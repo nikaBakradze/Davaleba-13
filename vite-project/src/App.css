@@ -1,0 +1,90 @@
+.app {
+  min-height: 100svh;
+  padding: 32px 20px;
+  background: #f6f6f6;
+  color: #222222;
+}
+
+.cart-header {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  color: #222222;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.product-card {
+  display: flex;
+  min-height: 200px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.electronics-card {
+  border-color: #3b82f6;
+  background: #f0f7ff;
+}
+
+.product-category {
+  width: fit-content;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #eeeeee;
+  color: #555555;
+  font-size: 13px;
+}
+
+.product-card h2 {
+  margin: 16px 0 8px;
+  color: #222222;
+  font-size: 20px;
+}
+
+.product-price {
+  margin: 0 0 16px;
+  color: #111111;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.product-card button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.product-card button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 20px 12px;
+  }
+
+  .cart-header {
+    font-size: 20px;
+  }
+}
